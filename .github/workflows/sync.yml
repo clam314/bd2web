@@ -1,11 +1,12 @@
 name: Sync upstream roster
 
-# 每周五 21:00 UTC（周六早晨北京时间）检查上游素材仓库，
-# 有新内容则重新生成 roster.json、更新 characters.html 里钉住的 commit 并提交，
+# 每周五 01:00 UTC（北京时间周五 09:00）检查上游素材仓库（游戏周四更新），
+# 有新内容则重新生成 roster.json、更新 characters.html 里钉住的 commit 并提交。
 # Pages 随提交自动重新部署。也可在 Actions 页面手动触发（workflow_dispatch）。
+# LiteNav 的角色目录在同一天 07:23 UTC 读取这里的名册，中间留出 GitHub 定时任务的延迟。
 on:
   schedule:
-    - cron: "0 21 * * 5"
+    - cron: "0 1 * * 5"
   workflow_dispatch:
 
 permissions:
