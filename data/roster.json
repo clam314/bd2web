@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T02:45:19+00:00",
- "source": "Brown-Dust-2-Asset@1f7de92e96f0",
- "commit": "1f7de92e96f0",
+ "generatedAt": "2026-12-10T01:15:11+00:00",
+ "source": "Brown-Dust-2-Asset@32fe9481f230",
+ "commit": "32fe9481f230",
  "characters": [
   {
    "id": "0001",
@@ -918,6 +918,18 @@
       "atlas": "spine/cutscenes/cutscene_char003501/cutscene_char003501.atlas"
      },
      "bg": null
+    },
+    {
+     "label": "服装 02",
+     "idle": {
+      "skeleton": "spine/char/char003502/char003502.skel",
+      "atlas": "spine/char/char003502/char003502.atlas"
+     },
+     "cutscene": {
+      "skeleton": "spine/cutscenes/cutscene_char003502/cutscene_char003502.skel",
+      "atlas": "spine/cutscenes/cutscene_char003502/cutscene_char003502.atlas"
+     },
+     "bg": null
     }
    ]
   },
@@ -982,6 +994,18 @@
       "bg/003604_1.png",
       "bg/003604_2.png"
      ]
+    },
+    {
+     "label": "服装 94",
+     "idle": {
+      "skeleton": "spine/char/char003694/char003694.skel",
+      "atlas": "spine/char/char003694/char003694.atlas"
+     },
+     "cutscene": {
+      "skeleton": "spine/cutscenes/cutscene_char003694/cutscene_char003694.skel",
+      "atlas": "spine/cutscenes/cutscene_char003694/cutscene_char003694.atlas"
+     },
+     "bg": null
     }
    ]
   },
@@ -1278,6 +1302,15 @@
       "skeleton": "spine/cutscenes/cutscene_char004202/cutscene_char004202.skel",
       "atlas": "spine/cutscenes/cutscene_char004202/cutscene_char004202.atlas"
      },
+     "bg": null
+    },
+    {
+     "label": "服装 92",
+     "idle": {
+      "skeleton": "spine/char/char004292/char004292.skel",
+      "atlas": "spine/char/char004292/char004292.atlas"
+     },
+     "cutscene": null,
      "bg": null
     }
    ]
@@ -2658,6 +2691,18 @@
       "bg/067504_1.png",
       "bg/067504_2.png"
      ]
+    },
+    {
+     "label": "服装 92",
+     "idle": {
+      "skeleton": "spine/char/char067592/char067592.skel",
+      "atlas": "spine/char/char067592/char067592.atlas"
+     },
+     "cutscene": {
+      "skeleton": "spine/cutscenes/cutscene_char067592/cutscene_char067592.skel",
+      "atlas": "spine/cutscenes/cutscene_char067592/cutscene_char067592.atlas"
+     },
+     "bg": null
     }
    ]
   },
@@ -2776,6 +2821,18 @@
       "atlas": "spine/cutscenes/cutscene_char067803/cutscene_char067803.atlas"
      },
      "bg": null
+    },
+    {
+     "label": "服装 04",
+     "idle": {
+      "skeleton": "spine/char/char067804/char067804.skel",
+      "atlas": "spine/char/char067804/char067804.atlas"
+     },
+     "cutscene": {
+      "skeleton": "spine/cutscenes/cutscene_char067804/cutscene_char067804.skel",
+      "atlas": "spine/cutscenes/cutscene_char067804/cutscene_char067804.atlas"
+     },
+     "bg": null
     }
    ]
   },
@@ -2825,6 +2882,15 @@
       "skeleton": "spine/cutscenes/cutscene_char068001/cutscene_char068001.skel",
       "atlas": "spine/cutscenes/cutscene_char068001/cutscene_char068001.atlas"
      },
+     "bg": null
+    },
+    {
+     "label": "服装 02",
+     "idle": {
+      "skeleton": "spine/char/char068002/char068002.skel",
+      "atlas": "spine/char/char068002/char068002.atlas"
+     },
+     "cutscene": null,
      "bg": null
     }
    ]
